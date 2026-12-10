@@ -1,0 +1,5 @@
+*.wav
+__pycache__/
+.venv/
+.superpowers/
+.pytest_cache/

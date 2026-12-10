@@ -1,0 +1,12 @@
+# HIGH band. Released tracks are discovered from SoundCloud automatically
+# (cached in data/tracks.json). List unreleased ones here; each disappears
+# from this "soon" list on its own once a track with the same title is out.
+
+[soundcloud]
+user = "dutchakio"
+id = 1649447423        # numeric user id, used for the public RSS feed
+max = 8                # how many released tracks to show
+
+[[unreleased]]
+title = "Both of Us"
+length = "2:39"

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+      <channel>
+        <atom:link href="https://feeds.soundcloud.com/users/soundcloud:users:1649447423/sounds.rss" rel="self" type="application/rss+xml"/>
+        <atom:link href="https://feeds.soundcloud.com/users/soundcloud:users:1649447423/sounds.rss?before=2237427086" rel="next" type="application/rss+xml"/>
+        <title>Roman Dutchak</title>
+        <link>http://dutchak.io/</link>
+        <pubDate>Wed, 09 Dec 2026 19:34:14 +0000</pubDate>
+        <lastBuildDate>Wed, 09 Dec 2026 19:34:14 +0000</lastBuildDate>
+        <ttl>60</ttl>
+        <language>en</language>
+        <copyright>All rights reserved</copyright>
+        <webMaster>feeds@soundcloud.com (SoundCloud Feeds)</webMaster>
+        <description>Drum and bass maker</description>
+        <itunes:subtitle>Drum and bass maker</itunes:subtitle>
+        <itunes:owner>
+          <itunes:name>Roman Dutchak</itunes:name>
+          <itunes:email>feeds@soundcloud.com</itunes:email>
+        </itunes:owner>
+        <itunes:author>Roman Dutchak</itunes:author>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:image href="https://i1.sndcdn.com/avatars-a8imguHSOCWZewoW-M1DBDw-original.jpg"/>
+        <image>
+          <url>https://i1.sndcdn.com/avatars-a8imguHSOCWZewoW-M1DBDw-original.jpg</url>
+          <title>Roman Dutchak</title>
+          <link>http://dutchak.io/</link>
+        </image>
+        
+        <item>
+      <guid isPermaLink="false">tag:soundcloud,2010:tracks/2424850986</guid>
+      <title>Found U</title>
+      <pubDate>Wed, 09 Dec 2026 19:32:25 +0000</pubDate>
+      <link>https://soundcloud.com/dutchakio/found-u</link>
+      <itunes:duration>00:02:51</itunes:duration>
+      <itunes:author>Roman Dutchak</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>Found U by Roman Dutchak</itunes:summary>
+      <itunes:subtitle>Found U by Roman Dutchak</itunes:subtitle>
+      <description>Found U by Roman Dutchak</description>
+      <enclosure type="audio/mpeg" url="https://feeds.soundcloud.com/stream/2424850986-dutchakio-found-u.mp3" length="2737676"/>
+      <itunes:image href="https://i1.sndcdn.com/artworks-EEFlmuAC7KrnAbbv-iyAkXQ-t3000x3000.jpg"/>
+    </item><item>
+      <guid isPermaLink="false">tag:soundcloud,2010:tracks/2407529763</guid>
+      <title>Hard to see</title>
+      <pubDate>Fri, 25 Sep 2026 09:53:46 +0000</pubDate>
+      <link>https://soundcloud.com/dutchakio/hard-to-see</link>
+      <itunes:duration>00:03:40</itunes:duration>
+      <itunes:author>Roman Dutchak</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>Hard to see by Roman Dutchak</itunes:summary>
+      <itunes:subtitle>Hard to see by Roman Dutchak</itunes:subtitle>
+      <description>Hard to see by Roman Dutchak</description>
+      <enclosure type="audio/mpeg" url="https://feeds.soundcloud.com/stream/2407529763-dutchakio-hard-to-see.mp3" length="3528455"/>
+      <itunes:image href="https://i1.sndcdn.com/artworks-sdudenH1tNQqYosn-0LQtOg-t3000x3000.jpg"/>
+    </item><item>
+      <guid isPermaLink="false">tag:soundcloud,2010:tracks/2345311019</guid>
+      <title>SPIRAL</title>
+      <pubDate>Tue, 22 Sep 2026 14:27:47 +0000</pubDate>
+      <link>https://soundcloud.com/dutchakio/spiral</link>
+      <itunes:duration>00:02:30</itunes:duration>
+      <itunes:author>Roman Dutchak</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>SPIRAL by Roman Dutchak</itunes:summary>
+      <itunes:subtitle>SPIRAL by Roman Dutchak</itunes:subtitle>
+      <description>SPIRAL by Roman Dutchak</description>
+      <enclosure type="audio/mpeg" url="https://feeds.soundcloud.com/stream/2345311019-dutchakio-spiral.mp3" length="2412086"/>
+      <itunes:image href="https://i1.sndcdn.com/artworks-nJ00o46OM38iHfyN-0nIjHA-t3000x3000.jpg"/>
+    </item></channel></rss>

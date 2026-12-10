@@ -1,0 +1,28 @@
+# Overrides for the MID band. Keys per repo: label (display name), blurb, pin, hide.
+# Anything not listed here appears automatically while it's pushed within 30 days.
+
+[repo."paseo-plugin-account-switcher"]
+label = "account-switcher"
+blurb = "several Claude & Codex accounts, one per agent"
+
+[repo."paseo-plugin-secure-input"]
+label = "secure-input"
+blurb = "secrets travel sealed, the agent only gets a path"
+
+[repo."paseo-plugin-mermaid"]
+label = "mermaid"
+blurb = "Mermaid diagrams right in the Paseo timeline"
+
+[repo."paseo-plugin-machine-status"]
+label = "machine-status"
+blurb = "CPU, GPU, memory, ports and Docker at a glance"
+
+[repo."paseo-plugin-machine-cleaner"]
+label = "machine-cleaner"
+blurb = "finds what quietly fills your disk"
+
+[repo."bimp-mcp"]
+blurb = "MCP server for BIMP ERP, ~140 tools"
+
+[repo."lidarka"]
+blurb = "free local-first LiDAR scanner for iPhone & iPad"
