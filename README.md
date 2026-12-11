@@ -8,33 +8,33 @@ Roman Dutchak, Kyiv. Engineer and co-owner of <a href="https://heylove.com.ua">H
 
 <pre>
 <b>what I maintain     version  pushed     last 6 weeks</b>
-<a href="https://github.com/dutchakdev/awesome-vpn">awesome-vpn</a>         v1.0.1   today      ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█
-  Open-source VPN tools you can actually use: one…
-<a href="https://github.com/dutchakdev/paseo-plugin-account-switcher">account-switcher</a>    v0.12.0  today      ▇▄▄▄▁▁▁▁▁▁▄▂▅▁▃▃▇▁▁█▄
-  several Claude &amp; Codex accounts, one per agent
-<a href="https://github.com/dutchakdev/paseo-plugin-machine-cleaner">machine-cleaner</a>     -        today      ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█
-  finds what quietly fills your disk
-<a href="https://github.com/dutchakdev/paseo-plugin-machine-status">machine-status</a>      v0.7.1   today      ▅▆▆▁▆▁▁▁▁▁▆▁▆▁▅▁▅▅▁▇█
-  CPU, GPU, memory, ports and Docker at a glance
-<a href="https://github.com/dutchakdev/paseo-plugin-mermaid">mermaid</a>             v0.5.3   today      ▁▄▄█▁▁▁▁▁▁▄▃▅▁▄▁▄▁▁▁▃
-  Mermaid diagrams right in the Paseo timeline
-<a href="https://github.com/dutchakdev/paseo-plugin-secure-input">secure-input</a>        v0.4.2   today      ▁▄█▁▃▁▁▁▁▁▅▁▇▁▄▁▆▁▁▃▃
-  secrets travel sealed, the agent only gets a path
-<a href="https://github.com/dutchakdev/bimp-mcp">bimp-mcp</a>            v0.7.2   yesterday  ▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▆
-  MCP server for BIMP ERP, ~140 tools
-<a href="https://github.com/dutchakdev/lidarka">lidarka</a>             -        yesterday  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▇▂
+<a href="https://github.com/dutchakdev/lidarka">lidarka</a>             -        today      ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁██▃▄
   free local-first LiDAR scanner for iPhone &amp; iPad
+<a href="https://github.com/dutchakdev/paseo-plugin-machine-cleaner">machine-cleaner</a>     v1.1.2   today      ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█
+  finds what quietly fills your disk
+<a href="https://github.com/dutchakdev/awesome-vpn">awesome-vpn</a>         v1.0.1   yesterday  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█
+  Open-source VPN tools you can actually use: one…
+<a href="https://github.com/dutchakdev/paseo-plugin-account-switcher">account-switcher</a>    v0.12.0  yesterday  ▆▁▅▃▁▁▁▁▁▄▁▃▄▂▂▄▇▁▃█▂
+  several Claude &amp; Codex accounts, one per agent
+<a href="https://github.com/dutchakdev/paseo-plugin-machine-status">machine-status</a>      v0.7.1   yesterday  ▆▁▆▁▆▁▁▁▁▆▁▁▆▁▅▁▅▅▇█▄
+  CPU, GPU, memory, ports and Docker at a glance
+<a href="https://github.com/dutchakdev/paseo-plugin-mermaid">mermaid</a>             v0.5.3   yesterday  ▅▁█▇▁▁▁▁▁▄▃▁▅▃▃▁▄▁▁▁▃
+  Mermaid diagrams right in the Paseo timeline
+<a href="https://github.com/dutchakdev/paseo-plugin-secure-input">secure-input</a>        v0.4.3   yesterday  ▄▁█▃▁▁▁▁▁▅▁▁▇▃▃▁▆▁▁▃▆
+  secrets travel sealed, the agent only gets a path
+<a href="https://github.com/dutchakdev/bimp-mcp">bimp-mcp</a>            v0.7.2   2d ago     ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▇▁
+  MCP server for BIMP ERP, ~140 tools
 </pre>
 
 <img src="assets/band-high.svg" width="100%" alt="HIGH, 6-16 kHz: release"/>
 
 <pre>
 soon     <b>Both of Us</b>                2:39   that one, scrolling up top
-2026-10  <a href="https://soundcloud.com/dutchakio/found-u">Found U</a>                   2:51    129 plays
-2026-09  <a href="https://soundcloud.com/dutchakio/hard-to-see">Hard to see</a>               3:40    237 plays
-2026-06  <a href="https://soundcloud.com/dutchakio/spiral">SPIRAL</a>                    2:30    227 plays
+2026-10  <a href="https://soundcloud.com/dutchakio/found-u">Found U</a>                   2:51    144 plays
+2026-09  <a href="https://soundcloud.com/dutchakio/hard-to-see">Hard to see</a>               3:40    239 plays
+2026-06  <a href="https://soundcloud.com/dutchakio/spiral">SPIRAL</a>                    2:30    229 plays
 2026-04  <a href="https://soundcloud.com/dutchakio/know-you">Know you</a>                  3:32   2.5k plays
-2026-03  <a href="https://soundcloud.com/dutchakio/out-my-head">Get out of my head</a>        2:34    342 plays
+2026-03  <a href="https://soundcloud.com/dutchakio/out-my-head">Get out of my head</a>        2:34    343 plays
 2026-01  <a href="https://soundcloud.com/dutchakio/jester-extended">Jester [Extended]</a>         3:47    460 plays
 2026-01  <a href="https://soundcloud.com/dutchakio/let-my-walls-down-radio-edit">Let My Walls Down (Radio…</a> 2:29    205 plays
 2026-01  <a href="https://soundcloud.com/dutchakio/let-my-walls-down">Let My Walls Down</a>         3:00   2.6k plays
