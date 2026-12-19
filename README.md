@@ -8,21 +8,21 @@ Roman Dutchak, Kyiv. Engineer and co-owner of <a href="https://heylove.com.ua">H
 
 <pre>
 <b>what I maintain     version  pushed     last 6 weeks</b>
-<a href="https://github.com/dutchakdev/awesome-vpn">awesome-vpn</a>         v1.2.0   yesterday  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▃▁▄
-  Open-source VPN tools you can actually use: one…
-<a href="https://github.com/dutchakdev/paseo-plugin-account-switcher">account-switcher</a>    v0.14.0  yesterday  ▁▁▁▁▁▁▄▂▅▁▃▃▇▁▁█▄▅▃▁▂
+<a href="https://github.com/dutchakdev/paseo-plugin-account-switcher">account-switcher</a>    v0.14.0  yesterday  ▁▁▁▁▁▄▁▃▄▂▂▄▇▁▃█▅▂▂▂▁
   several Claude &amp; Codex accounts, one per agent
-<a href="https://github.com/dutchakdev/paseo-plugin-machine-cleaner">machine-cleaner</a>     v1.1.4   yesterday  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▆▃▁▁
+<a href="https://github.com/dutchakdev/awesome-vpn">awesome-vpn</a>         v1.2.0   2d ago     ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▃▄▁
+  Open-source VPN tools you can actually use: one…
+<a href="https://github.com/dutchakdev/paseo-plugin-machine-cleaner">machine-cleaner</a>     v1.1.4   2d ago     ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▃▁▁
   finds what quietly fills your disk
-<a href="https://github.com/dutchakdev/paseo-plugin-machine-status">machine-status</a>      v0.7.2   yesterday  ▆▁▁▁▁▁▆▁▆▁▅▁▅▅▁▇█▁▃▁▁
+<a href="https://github.com/dutchakdev/paseo-plugin-machine-status">machine-status</a>      v0.7.2   2d ago     ▆▁▁▁▁▆▁▁▆▁▅▁▅▅▇█▄▁▄▁▁
   CPU, GPU, memory, ports and Docker at a glance
-<a href="https://github.com/dutchakdev/paseo-plugin-mermaid">mermaid</a>             v0.6.0   yesterday  ▁▁▁▁▁▁▆▄█▁▆▁▆▁▁▁▄▁▄▁▁
+<a href="https://github.com/dutchakdev/paseo-plugin-mermaid">mermaid</a>             v0.6.0   2d ago     ▁▁▁▁▁▆▄▁█▄▄▁▆▁▁▁▄▁▄▁▁
   Mermaid diagrams right in the Paseo timeline
-<a href="https://github.com/dutchakdev/paseo-plugin-secure-input">secure-input</a>        v0.6.0   yesterday  ▃▁▁▁▁▁▆▁█▁▅▁▆▁▁▃▆▁▃▃█
+<a href="https://github.com/dutchakdev/paseo-plugin-secure-input">secure-input</a>        v0.6.0   2d ago     ▁▁▁▁▁▅▁▁▇▃▃▁▆▁▁▃▆▁▃█▁
   secrets travel sealed, the agent only gets a path
-<a href="https://github.com/dutchakdev/lidarka">lidarka</a>             -        4d ago     ▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▇▂▅▂▁▁
+<a href="https://github.com/dutchakdev/lidarka">lidarka</a>             -        5d ago     ▁▁▁▁▁▁▁▁▁▁▁▁▁██▃▆▁▂▁▁
   free local-first LiDAR scanner for iPhone &amp; iPad
-<a href="https://github.com/dutchakdev/bimp-mcp">bimp-mcp</a>            v0.7.2   9d ago     ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▆▁▁▁▁
+<a href="https://github.com/dutchakdev/bimp-mcp">bimp-mcp</a>            v0.7.2   10d ago    ▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▇▁▁▁▁▁
   MCP server for BIMP ERP, ~140 tools
 </pre>
 
@@ -33,7 +33,7 @@ soon     <b>Both of Us</b>                2:39   that one, scrolling up top
 2026-10  <a href="https://soundcloud.com/dutchakio/found-u">Found U</a>                   2:51    146 plays
 2026-09  <a href="https://soundcloud.com/dutchakio/hard-to-see">Hard to see</a>               3:40    240 plays
 2026-06  <a href="https://soundcloud.com/dutchakio/spiral">SPIRAL</a>                    2:30    229 plays
-2026-04  <a href="https://soundcloud.com/dutchakio/delerium-feat-sarah-mclachlan-silence-roman-dutchak-remix">Delerium feat. Sarah McL…</a> 3:25     31 plays
+2026-04  <a href="https://soundcloud.com/dutchakio/delerium-feat-sarah-mclachlan-silence-roman-dutchak-remix">Delerium feat. Sarah McL…</a> 3:25     34 plays
 2026-04  <a href="https://soundcloud.com/dutchakio/know-you">Know you</a>                  3:32   2.5k plays
 2026-03  <a href="https://soundcloud.com/dutchakio/out-my-head">Get out of my head</a>        2:34    343 plays
 2026-01  <a href="https://soundcloud.com/dutchakio/jester-extended">Jester [Extended]</a>         3:47    462 plays
